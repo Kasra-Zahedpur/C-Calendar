@@ -1,6 +1,6 @@
 # ccal
 
-[![CI](https://github.com/YOUR_USERNAME/ccal/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/ccal/actions/workflows/ci.yml)
+[!📅(https://github.com/YOUR_USERNAME/ccal/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/ccal/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A small command-line calendar written in C. Print the current month, any month, or a whole year, with today's date highlighted in your terminal.
